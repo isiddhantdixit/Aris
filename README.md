@@ -89,9 +89,7 @@ Mac builds must be made on a Mac (`npx electron-builder --mac`). Releases for bo
 
 <div align="center">
 
-### Made with ❤️ by **Aryabandhu** & **Yashu Developer**
-
-Follow us on Instagram: [**@aru_code**](https://www.instagram.com/aru_code/) · [**@yashudeveloper**](https://www.instagram.com/yashudeveloper/)
+**Developer:** Siddhant Dixit · Instagram: [**@sidz.dixit**](https://www.instagram.com/sidz.dixit/)
 
 <sub>Released under the [MIT License](LICENSE).</sub>
 
