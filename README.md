@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/icon.svg" width="96" alt="Jiwa logo" />
+<img src="assets/icon.svg" width="96" alt="Aris logo" />
 
 # Aris
 
@@ -25,23 +25,23 @@ All versions are on the [Releases page](https://github.com/isiddhantdixit/Aris/r
 
 ### First launch
 
-The Windows build is unsigned and the Mac build is not notarized. Check the source and release before opening. On Mac, drag Jiwa into Applications. Voice and desktop control need Microphone, Screen Recording and Accessibility permissions.
+The Windows build is unsigned and the Mac build is not notarized. Check the source and release before opening. On Mac, drag Aris into Applications. Voice and desktop control need Microphone, Screen Recording and Accessibility permissions.
 
-## What Jiwa can do
+## What Aris can do
 
-- 🎙️ **Hands-free voice.** Say **"Hey Jiwa"**, **"Hello Jiwa"** or **"Okay Jiwa"**. A soft chime tells you it's listening. Then just talk.
+- 🎙️ **Hands-free voice.** Say **"Hey Aris"**, **"Hello Aris"** or **"Okay Aris"**. A soft chime tells you it's listening. Then just talk.
 - 🇮🇳 **Hindi, English, Hinglish.** *"YouTube kholo aur lofi music search karo"* works as well as *"Open YouTube and search lofi music"*. Pick **Hinglish** under Settings → Language and replies come back in Hinglish.
-- 👀 **Sees your screen.** Jiwa looks at what's on screen and finds the right button, link or search box by name.
-- 🖱️ **Clicks like a human.** The pointer moves on a natural curve and lands in the middle of the control. If the page changes or a click does nothing, Jiwa looks again and tries another way.
-- 🙌 **No popups to click.** In hands-free mode Jiwa doesn't stop to ask for approval. Press **Esc** or the **Stop** button at any time.
+- 👀 **Sees your screen.** Aris looks at what's on screen and finds the right button, link or search box by name.
+- 🖱️ **Clicks like a human.** The pointer moves on a natural curve and lands in the middle of the control. If the page changes or a click does nothing, Aris looks again and tries another way.
+- 🙌 **No popups to click.** In hands-free mode Aris doesn't stop to ask for approval. Press **Esc** or the **Stop** button at any time.
 - 🧩 **Floating bar.** Press **Ctrl + Space** (Windows) to type a command from anywhere.
 
 ## Getting started
 
-1. **Install** Jiwa from the links above and open it.
-2. **Connect an AI.** Go to **Connections → Add API key**. Jiwa works best with **Gemini Live**: get a key from [Google AI Studio](https://aistudio.google.com/apikey), paste it in and choose a Live model. OpenAI, OpenRouter and other providers work too.
-3. **Turn on "Hey Jiwa"** (Windows). Open **Voice**, choose **Start AI voice after wake** and click **Enable "Hey Jiwa"**.
-4. **Talk.** Say *"Hey Jiwa"*, wait for the chime, then for example:
+1. **Install** Aris from the links above and open it.
+2. **Connect an AI.** Go to **Connections → Add API key**. Aris works best with **Gemini Live**: get a key from [Google AI Studio](https://aistudio.google.com/apikey), paste it in and choose a Live model. OpenAI, OpenRouter and other providers work too.
+3. **Turn on "Hey Aris"** (Windows). Open **Voice**, choose **Start AI voice after wake** and click **Enable "Hey Aris"**.
+4. **Talk.** Say *"Hey Aris"*, wait for the chime, then for example:
    - *"YouTube kholo aur Arijit Singh ke songs chalao"*
    - *"Notepad kholo aur likho: kal meeting 10 baje hai"*
    - *"Is page ko neeche scroll karo"*
@@ -51,11 +51,11 @@ The Windows build is unsigned and the Mac build is not notarized. Check the sour
 
 | Dashboard (dark) | Dashboard (light) |
 | --- | --- |
-| <img src="media/dashboard-dark.png" alt="Jiwa dashboard in dark mode" /> | <img src="media/dashboard-light.png" alt="Jiwa dashboard in light mode" /> |
+| <img src="media/dashboard-dark.png" alt="Aris dashboard in dark mode" /> | <img src="media/dashboard-light.png" alt="Aris dashboard in light mode" /> |
 
 | Voice settings | Connections |
 | --- | --- |
-| <img src="media/voice.png" alt="Voice settings with Hey Jiwa" /> | <img src="media/connections.png" alt="AI connections" /> |
+| <img src="media/voice.png" alt="Voice settings with Hey Aris" /> | <img src="media/connections.png" alt="AI connections" /> |
 
 | Floating bar | Status cards |
 | --- | --- |
@@ -65,7 +65,7 @@ The Windows build is unsigned and the Mac build is not notarized. Check the sour
 
 - **Your API key stays on your computer.** It is encrypted with your operating system's secure storage and never leaves your machine except to talk to the AI provider you chose. It is never part of this repository.
 - **Screen and voice** are sent only to your chosen AI provider, and only while a session is running. Close sensitive windows before you start.
-- **"Hey Jiwa"** is recognized locally by Windows speech recognition. No audio leaves your computer until you wake Jiwa.
+- **"Hey Aris"** is recognized locally by Windows speech recognition. No audio leaves your computer until you wake Aris.
 - **Hands-free mode does what you say without asking first.** A wrong click could send or delete something. Press **Esc** or **Stop** to end a session immediately. To get approval questions back, go to **Connections → Approvals**.
 - Live AI providers charge for usage. Check your provider's pricing.
 
