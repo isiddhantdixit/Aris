@@ -89,7 +89,7 @@ Mac builds must be made on a Mac (`npx electron-builder --mac`). Releases for bo
 
 <div align="center">
 
-** Siddhant Dixit · Instagram: [**@sidz.dixit**](https://www.instagram.com/sidz.dixit/)
+   Siddhant Dixit · Instagram: [**@sidz.dixit**](https://www.instagram.com/sidz.dixit/)
 
 <sub>Released under the [MIT License](LICENSE).</sub>
 
